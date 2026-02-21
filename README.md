@@ -1,4 +1,4 @@
-# SentinelKey - Keylogger Detection System
+# Keylogger Detection System
 
 A defensive cybersecurity tool built in Python to detect potential keylogging activity.
 
